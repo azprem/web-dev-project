@@ -1,0 +1,18 @@
+td{
+    border: 1px solid black;
+}
+body{
+    background-color: antiquewhite;
+}
+ul{
+    color: rgb(12, 206, 142);
+}
+ol{
+    color: rgb(137, 91, 181);
+}
+tr{
+    background-color: aqua;
+}
+ul{
+    background-color: rgb(227, 18, 196);
+}

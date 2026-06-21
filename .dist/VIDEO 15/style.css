@@ -1,0 +1,17 @@
+h1{
+    color: yellow;
+    background-color: red;
+}
+ol{
+    color: rgb(2, 2, 41);
+}
+li{
+    color: rgb(25, 203, 156);
+}
+p{
+    background-color: rgb(123, 105, 139);
+    color: chartreuse;
+}
+body{
+    background-color: rgb(207, 104, 30);
+}

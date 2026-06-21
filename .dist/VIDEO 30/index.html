@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Varibles</title>
+    <style>
+
+        :root{
+            --color: rgb(13, 245, 241);
+            --secolor: rgb(97, 179, 245);
+        }
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .nav{
+            background-color: var(--color);
+        }
+        ul{
+            display: flex;
+        }
+        ul li{
+            list-style: none;
+            padding: 34px;
+        }
+        ul li:first-child{
+            background-color: rgb(16, 203, 122);
+        }
+        .Container{
+            background-color: var(--secolor);
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div class="nav">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </div>
+    <div class="Container">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi harum nesciunt id dolor veniam, magni dolore consectetur sunt quia ea in ad quae! Corporis, aut repudiandae laudantium accusantium officia non!
+    </div>
+    
+</body>
+</html>
